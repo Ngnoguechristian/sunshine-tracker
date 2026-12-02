@@ -1,0 +1,31 @@
+{
+  "id": "/sunshine-field-tracker",
+  "name": "SUNSHINE FIELD & BI TRACKER",
+  "short_name": "SUNSHINE",
+  "description": "Application terrain hors-ligne et suivi BI pour les équipes Sunshine Plus SARL (Orange Cameroun).",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#111827",
+  "theme_color": "#FF6600",
+  "orientation": "portrait",
+  "lang": "fr",
+  "categories": [
+    "business",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
